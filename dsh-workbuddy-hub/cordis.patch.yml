@@ -1,0 +1,9 @@
+# dsh-workbuddy-hub bundle patch.
+#
+# Inserts the plugin row into the profile root. The plugin is inert until its
+# apply() runs: it starts the bundled workbuddy2api-hub gateway on loopback,
+# registers the `workbuddy-hub` model provider, and serves the settings card
+# that scans the local WorkBuddy desktop client's credentials.
+- insert:
+    - id: workbuddy-hub
+      name: 'dsh-workbuddy-hub'
